@@ -1,0 +1,301 @@
+Temperature_Category,Rainfall_Category,Humidity_Level,Heat_Index,Satisfaction_Rating,Booking_Likelihood,Cancellation_Probability
+Hot,None,Low,95,3.3,0.338341517,15.4
+Extreme Heat,None,Medium,112,1.9,0.513385511,35.3
+Cool,Moderate,High,52,3,0.487203257,0.4
+Hot,Light,High,93,2.9,0.138167214,20.5
+Hot,Light,High,82,3,0.495454367,13.8
+Extreme Heat,None,Low,112,2.3,0.037039162,32.9
+Cool,Heavy,Medium,45,2.1,0.924362158,7.9
+Cool,Light,Medium,57,3.4,0.885723417,0
+Hot,Heavy,Medium,98,2.1,0.565461812,43.7
+Moderate,Light,High,64,3.7,0.732866754,0
+Hot,Heavy,Low,94,1.7,0.234794414,51.2
+Hot,Moderate,High,81,2.5,0.48095622,5.8
+Hot,Heavy,High,89,2.5,0.488364443,42.7
+Hot,Moderate,Medium,97,2.6,0.405018901,15.8
+Extreme Heat,Moderate,High,110,2,0.181140021,40.5
+Cool,Heavy,Medium,52,2.1,0.624148755,15.5
+Extreme Heat,Moderate,Low,104,1.4,0.349711805,37.7
+Extreme Heat,None,Medium,106,2.3,0.642801465,33
+Extreme Heat,Moderate,Low,107,1,0.578461689,42.5
+Hot,Light,Medium,80,3.3,0.553028449,24.5
+Moderate,Heavy,High,60,2.6,0.64876243,15.4
+Cool,None,High,57,3.9,0.838722962,0
+Moderate,Heavy,Low,74,3.6,0.325919096,28.9
+Extreme Heat,Light,Low,100,1,0.611952865,26.6
+Extreme Heat,Light,Low,110,1,0.54107609,33.9
+Moderate,Light,Medium,76,4.8,0.569459259,7.1
+Moderate,Moderate,Medium,72,4.3,0.54970186,15.2
+Moderate,Moderate,Low,60,3.4,0.538775625,0.9
+Extreme Heat,Heavy,High,101,1,0.356006097,47.4
+Extreme Heat,Heavy,Medium,108,1,0.061625998,43.1
+Cool,None,Medium,42,3.5,0.97631612,0
+Cool,None,Medium,40,3.9,0.496253421,0
+Extreme Heat,Heavy,Low,104,1,0.252430819,41.6
+Moderate,Moderate,Low,75,4.4,0.858953693,10.5
+Moderate,Light,Low,65,4.6,0.791127593,0
+Cool,Heavy,Low,56,2.6,0.463834576,14.3
+Extreme Heat,None,Low,104,1.9,0.206589456,32.5
+Cool,Moderate,High,44,2.6,0.358049284,0
+Cool,Heavy,High,45,2.3,0.767428576,3
+Hot,Heavy,Low,82,2.5,0.194270149,32.5
+Hot,Moderate,Medium,84,2.1,0.474561512,12.6
+Hot,Heavy,Low,84,1.9,0.732273184,38.6
+Moderate,Moderate,High,69,2.9,0.295681316,8.2
+Extreme Heat,Light,High,109,2,0.566687959,30.1
+Extreme Heat,Moderate,Medium,102,2.2,0.659885201,30.3
+Extreme Heat,Moderate,High,100,1,0.111910216,30
+Extreme Heat,Moderate,Low,104,2.6,0.584743761,33.1
+Hot,Heavy,Medium,93,1.9,0.419647412,44.2
+Moderate,Heavy,Low,68,2.3,0.778908232,21.4
+Moderate,Moderate,Low,73,3.6,0.652791365,8.8
+Hot,Heavy,Medium,80,2.3,0.572267206,36.1
+Moderate,None,Low,78,5,0.611267345,12.1
+Hot,None,High,92,3.3,0.733695728,25.1
+Extreme Heat,Heavy,Low,112,1.4,0.455345951,63.6
+Hot,Heavy,Medium,83,1.3,0.472756187,26.1
+Extreme Heat,Moderate,Medium,113,1,0.530896482,44.1
+Extreme Heat,Light,Medium,100,1,0.222171319,30.7
+Cool,Heavy,Low,56,2.1,0.389404396,8.2
+Hot,None,Medium,87,3.3,0.336240063,22.6
+Cool,Moderate,Medium,41,2.9,0.570405327,0
+Hot,Heavy,Low,87,2.1,0.283214019,37.3
+Hot,None,High,86,2.6,0.70305421,15.3
+Cool,None,Low,41,3.1,0.533500456,0
+Cool,Light,Medium,42,3.3,0.884394443,0
+Hot,Moderate,Medium,97,2.1,0.203532924,31.1
+Moderate,Moderate,Low,71,4.3,0.84898228,5.1
+Extreme Heat,Light,High,100,1.4,0.651789173,27.2
+Cool,Light,Medium,51,3,0.699282005,0
+Extreme Heat,Moderate,Medium,104,1.5,0.582442888,30.6
+Moderate,Moderate,Medium,76,3.6,0.298087102,14.5
+Moderate,Heavy,Low,75,2.8,0.69196815,33.9
+Moderate,Heavy,Medium,74,2.9,0.342175097,21.5
+Cool,Light,High,54,3.4,0.950220786,0
+Moderate,Heavy,Medium,64,2.8,0.255672067,12.9
+Cool,None,Medium,53,4.1,0.743709041,0
+Moderate,Heavy,High,61,3,0.823981482,27.9
+Extreme Heat,Heavy,Medium,110,1,0.180212998,61.4
+Extreme Heat,None,Low,102,1.7,0.180879719,19.8
+Hot,Light,Low,86,2.3,0.195458935,23.1
+Extreme Heat,None,Low,105,2.1,0.245860146,44.2
+Hot,Heavy,High,81,2.2,0.505906587,32.3
+Extreme Heat,Light,Medium,105,1.6,0.119506314,32.8
+Cool,Heavy,Low,57,2.3,0.516017217,8.7
+Extreme Heat,None,High,101,2.3,0.075443443,31.4
+Hot,None,Medium,97,3.3,0.681207652,32.9
+Hot,Heavy,High,94,1.8,0.182069231,47.7
+Moderate,Moderate,Low,78,3.6,0.455005769,27.1
+Cool,Moderate,Low,41,2.8,0.381056631,0
+Extreme Heat,None,Low,103,1.9,0.31934447,23.2
+Moderate,None,High,65,4.6,0.854072902,1.9
+Extreme Heat,Moderate,High,100,1,0.310290727,16.9
+Extreme Heat,Moderate,Low,107,1.4,0.147698394,31.9
+Moderate,Heavy,High,74,3,0.7572193,36.3
+Moderate,Heavy,Low,69,3.7,0.803284189,25.8
+Moderate,Moderate,Low,78,3.5,0.389252085,12.3
+Moderate,Heavy,Medium,76,3,0.757512465,38.9
+Moderate,Heavy,High,64,3.5,0.923378733,18.8
+Extreme Heat,Light,Low,112,1.7,0.114826552,44.9
+Moderate,Heavy,Low,63,4.2,0.822590576,20
+Cool,None,High,49,2.8,0.755143203,0
+Hot,Heavy,Medium,96,1.8,0.379144333,39.7
+Moderate,Heavy,Medium,69,3.8,0.364752276,21.8
+Moderate,Moderate,Low,76,3.6,0.339816651,2.8
+Extreme Heat,None,High,111,1.6,0.531448796,37.3
+Moderate,Heavy,Medium,79,3,0.874089024,34.2
+Moderate,Heavy,High,64,2.7,0.660631354,14.6
+Moderate,Light,High,61,4.7,0.637574984,8
+Extreme Heat,Heavy,Low,105,1,0.438544186,54.4
+Moderate,Heavy,Medium,61,3.1,0.726637516,18.1
+Hot,Light,Low,92,1.9,0.345167356,26.4
+Extreme Heat,Moderate,Medium,113,1,0.049375687,35.3
+Hot,Heavy,Medium,90,2.4,0.617907768,41.8
+Extreme Heat,Light,Medium,110,1.8,0.248100118,33.4
+Moderate,None,Medium,75,5,0.791271386,16.8
+Hot,Moderate,Medium,90,2.7,0.27650525,15.7
+Extreme Heat,None,High,102,1.6,0.065617688,30.9
+Cool,None,Low,54,4.5,0.50036297,0
+Moderate,Light,High,75,5,0.58112365,11
+Extreme Heat,Heavy,Medium,114,1,0.571582181,57.3
+Cool,Light,Low,50,1.8,0.386316172,0
+Extreme Heat,Light,Medium,105,1.6,0.562525865,30.2
+Cool,Light,Low,55,3.3,0.716214458,0
+Moderate,Light,High,67,4,0.835552459,1.9
+Hot,Moderate,Low,83,2.2,0.339024659,19.4
+Cool,Heavy,Low,47,2,0.843968299,9
+Extreme Heat,None,Low,103,2.4,0.523693668,20
+Moderate,None,Low,62,4.5,0.50303221,0
+Cool,Heavy,Low,42,2.7,0.443801076,13.9
+Extreme Heat,None,Medium,110,2.5,0.545832594,43.6
+Extreme Heat,Heavy,Low,112,1,0.592941992,60.7
+Extreme Heat,None,Low,101,1.7,0.088781388,24.5
+Cool,Light,High,58,3,0.82376204,0
+Cool,None,Low,58,4.5,0.930714707,0
+Cool,Heavy,High,44,2.4,0.869416055,2.9
+Hot,Heavy,Medium,97,2.1,0.668712283,48.2
+Cool,Heavy,Low,49,1.5,0.786056447,15.7
+Cool,Heavy,High,45,2.4,0.615379257,0.7
+Cool,Heavy,High,40,2.7,0.562171194,0
+Hot,Moderate,Medium,84,2.6,0.347445644,19.7
+Cool,Moderate,Low,48,3,0.869653604,0
+Extreme Heat,None,Low,111,2,0.467502207,42.9
+Cool,Heavy,High,53,2.3,0.430215486,14.2
+Extreme Heat,None,Low,101,1.3,0.590873688,27
+Extreme Heat,Heavy,High,100,1,0.503954424,51.2
+Extreme Heat,Heavy,Low,113,1,0.347650172,53.7
+Hot,Moderate,High,92,2,0.397919476,21.3
+Hot,Moderate,Low,88,2.6,0.460939683,21.9
+Hot,Light,Medium,94,2.9,0.200547443,22.4
+Cool,Moderate,Low,54,3.3,0.52722075,4.5
+Extreme Heat,Light,Low,107,2.1,0.094698694,25.1
+Hot,Light,Medium,90,2.8,0.217194823,18.3
+Hot,Light,Low,95,3,0.472216181,20.3
+Cool,Light,Medium,56,3.6,0.713212636,0
+Hot,Light,Low,83,2.5,0.170717135,12.2
+Cool,None,High,40,3.4,0.953078697,0
+Moderate,Moderate,High,67,3.8,0.516500784,6.4
+Hot,Light,Low,96,2.5,0.642101621,23.1
+Moderate,Heavy,Low,62,3.7,0.945506758,19.4
+Cool,Moderate,Low,59,2.5,0.391275325,0
+Extreme Heat,Moderate,High,114,1.8,0.282258374,36.7
+Hot,Light,Low,94,2.6,0.105739101,32.6
+Cool,None,High,53,3.7,0.768996359,0
+Extreme Heat,Light,Medium,109,1.8,0.394383869,26.9
+Extreme Heat,None,High,111,1.6,0.168523973,27.9
+Moderate,Heavy,High,73,3.3,0.645047604,32.6
+Cool,Moderate,Medium,41,2.9,0.505324085,0
+Extreme Heat,Heavy,High,112,1,0.111495281,50.4
+Hot,None,Low,93,2.5,0.50091168,28.6
+Hot,None,Low,98,3.7,0.380555278,28.2
+Moderate,Heavy,High,66,3.3,0.699158363,23.1
+Extreme Heat,None,Low,102,1.7,0.324948049,34.6
+Cool,Heavy,High,54,2.9,0.895610844,5.7
+Hot,Moderate,Low,93,2.5,0.199748386,15.2
+Extreme Heat,Heavy,Low,110,1,0.303759158,64.9
+Extreme Heat,Moderate,High,114,1,0.413273976,33
+Moderate,Heavy,Low,72,3.2,0.55232705,20.5
+Hot,None,High,97,3.1,0.774819911,21.5
+Hot,Heavy,Low,85,2,0.583132577,47.4
+Cool,None,Low,42,3.9,0.859190315,0
+Hot,Heavy,Medium,98,2,0.539235561,52.2
+Cool,Heavy,Medium,54,2.8,0.876589183,13.2
+Hot,Light,High,84,2.8,0.699691192,13.2
+Moderate,None,Medium,69,4.2,0.764571185,7.4
+Hot,Light,High,86,2.7,0.594496983,10
+Cool,None,Medium,56,3.5,0.482553244,0
+Cool,Light,Low,46,2.2,0.406675443,0
+Moderate,Moderate,High,71,3.6,0.662542701,0
+Hot,Heavy,High,96,1.9,0.106020582,44.9
+Hot,None,Low,92,2.8,0.404413829,21.9
+Moderate,None,High,79,4.2,0.406209748,9.6
+Hot,Heavy,High,83,2.2,0.367609941,25.6
+Hot,None,Medium,89,2.6,0.595482841,17.1
+Cool,None,High,42,3.8,1,0
+Hot,Light,Low,88,2.2,0.178449763,20.2
+Hot,None,Medium,92,4.1,0.535545324,23.2
+Moderate,Moderate,Medium,77,3.7,0.819520091,12.5
+Moderate,Moderate,Low,74,3.7,0.354505121,4.8
+Extreme Heat,Heavy,Low,103,1.3,0.554708428,54
+Cool,None,Medium,54,3.3,0.619680811,0
+Hot,Heavy,High,81,2.4,0.363256821,24.7
+Hot,Moderate,Medium,94,2.4,0.691479832,12.5
+Extreme Heat,None,Low,107,2,0.160515454,32.1
+Hot,None,Medium,87,2.9,0.555916364,14.8
+Cool,Heavy,Low,56,2.8,0.787864437,17.7
+Extreme Heat,Moderate,Medium,111,1.4,0.044710097,34.6
+Cool,None,High,58,3.7,0.787231275,0
+Extreme Heat,Heavy,Medium,109,1,0.600929985,60.3
+Extreme Heat,Moderate,Medium,108,1.4,0.10953198,32
+Moderate,Heavy,Low,64,3.5,0.892732782,21.7
+Cool,Light,Low,45,3.2,0.806865982,0
+Hot,None,Low,99,3,0.549962749,22
+Hot,Light,Medium,81,2.3,0.537766505,13.9
+Cool,Moderate,High,52,2.9,0.494301532,0
+Hot,Light,Low,85,2,0.711121089,11.1
+Hot,Light,Low,84,2.8,0.723410278,8.5
+Cool,Moderate,Medium,40,2.7,0.750182796,0
+Extreme Heat,Heavy,Low,104,1,0.525053636,52.5
+Cool,Light,High,45,2.8,0.717354792,0
+Extreme Heat,Heavy,High,105,1,0.340639069,50.2
+Hot,Light,Low,95,2.6,0.496492071,29.1
+Hot,Heavy,Low,83,1.4,0.491800872,37.6
+Hot,Moderate,Medium,90,1.6,0.483485518,18.3
+Moderate,Light,High,68,4.5,0.805299532,11.8
+Extreme Heat,Moderate,High,106,1.9,0.333542299,43.3
+Moderate,Light,Low,62,3.9,0.389452464,0
+Moderate,Moderate,Medium,78,3.8,0.383399689,0
+Cool,Moderate,High,47,2.7,0.60316433,0
+Moderate,Light,High,64,3.9,0.789895936,0
+Cool,Light,Medium,43,3.5,0.815967189,0
+Cool,Light,Medium,45,3.6,0.840176512,0
+Moderate,None,High,61,4.2,0.657567357,6.7
+Extreme Heat,Heavy,High,103,1,0.429445213,52.7
+Extreme Heat,None,Medium,111,2.5,0.217410463,36
+Extreme Heat,None,High,110,2.3,0.307109556,34.7
+Extreme Heat,Moderate,Low,103,1.6,0.506567439,28.7
+Extreme Heat,Light,Low,114,2.2,0.528099667,45.1
+Moderate,Heavy,Medium,65,3.8,0.6101932,24.6
+Moderate,Moderate,Medium,76,4.2,0.321196995,10.4
+Hot,None,Medium,85,3.1,0.347003526,13.4
+Extreme Heat,Light,Low,102,1.5,0.077516684,43.7
+Moderate,Moderate,High,61,3.8,0.761957812,2.4
+Hot,Light,Low,94,2.5,0.304388775,16.2
+Extreme Heat,Moderate,High,110,1,0.350487181,34.4
+Cool,Light,Low,47,3.1,0.735966108,0
+Hot,None,High,98,3.1,0.233915894,23.4
+Moderate,Heavy,Low,72,3.1,0.556956817,28.4
+Cool,None,Medium,51,3.4,0.552336675,0
+Cool,Heavy,Low,44,2.2,0.606039873,0
+Cool,Light,High,45,3.7,0.572146968,0
+Hot,Moderate,Low,83,2.2,0.664271444,15.1
+Moderate,None,Low,78,5,0.389516002,9.3
+Cool,Heavy,Low,59,1.2,0.856468331,17.7
+Extreme Heat,None,Medium,100,2.5,0.32454442,32.3
+Cool,Heavy,Low,59,2.8,0.787747175,16.9
+Cool,None,Medium,56,3.9,0.772258891,0
+Hot,Heavy,Medium,91,1,0.561210179,45
+Hot,Heavy,Low,94,2.2,0.565634333,44.4
+Moderate,Light,Low,60,4.2,0.677906929,0
+Extreme Heat,Heavy,Low,109,1,0.355980314,49.6
+Hot,Light,High,93,3.2,0.518397521,15.6
+Cool,Heavy,Low,45,2.9,0.702835027,0
+Moderate,Moderate,Medium,64,3,0.372636667,1.6
+Cool,Moderate,Low,50,2.9,0.562309102,0
+Cool,Moderate,High,43,3.4,0.823713228,0
+Hot,Heavy,Low,92,2.3,0.473634139,45.8
+Moderate,Light,High,70,4.5,0.800773657,11.9
+Extreme Heat,Light,High,102,1,0.458005603,27.6
+Extreme Heat,Heavy,Low,100,1.1,0.67027999,40.3
+Hot,Moderate,Medium,85,2.2,0.320312717,13.5
+Hot,Moderate,High,97,2.7,0.305490618,30.9
+Moderate,Light,Low,69,4.3,0.560308291,6.9
+Extreme Heat,Moderate,Low,104,1.3,0.334487684,27.6
+Extreme Heat,None,Medium,106,2.3,0.546598838,41.4
+Extreme Heat,Light,High,109,1.6,0.171475256,42.9
+Cool,Moderate,High,51,2.8,0.785600124,0
+Extreme Heat,Light,Low,101,1.5,0.31318611,26.1
+Cool,None,Low,52,2.9,0.67611323,0
+Moderate,Light,Medium,67,4.4,0.71952432,0.1
+Cool,Light,Medium,41,2.9,0.593709182,0
+Moderate,Light,High,79,4.1,0.587569123,14.3
+Extreme Heat,Light,High,100,1.8,0.322818705,33.4
+Extreme Heat,None,Low,114,1.2,0.046479672,43.6
+Moderate,Heavy,High,64,2.6,0.517299233,28.8
+Hot,Light,Medium,88,2.6,0.193436036,14.1
+Moderate,Light,Medium,76,4.4,0.538012479,11.7
+Hot,Moderate,Low,88,2.6,0.49075104,8.5
+Cool,Light,Medium,50,2.6,0.67264894,0
+Cool,Moderate,Medium,54,3.1,0.802572767,0
+Cool,Heavy,Medium,45,2.2,0.407156905,7.1
+Extreme Heat,None,Medium,106,1.6,0.436273947,33.3
+Cool,None,Low,42,3.2,0.652288834,0
+Hot,Heavy,Low,96,2.1,0.334427568,43.9
+Cool,None,High,44,3.6,0.969791752,0
+Moderate,Heavy,Medium,71,3.3,0.325418242,23.9
+Moderate,Heavy,High,77,3.4,0.64304758,39.3
+Extreme Heat,Heavy,Low,113,1.2,0.369228388,63.4
+Moderate,None,Low,70,4.5,0.562995866,7.3
+Hot,Moderate,Low,88,2.3,0.277216714,13.4
+Cool,Heavy,Low,41,2.8,0.510804423,6.5
+Extreme Heat,Light,Low,111,1.6,0.550225802,35.3
